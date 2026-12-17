@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abhishek-dev27-portfolio.netlify.app/sitemap.xml

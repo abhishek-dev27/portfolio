@@ -2,30 +2,79 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <!-- SEO Meta Tags -->
-    <title>Abhishek Kumar | Full-Stack Developer & Software Engineer</title>
-    <meta name="description" content="Abhishek Kumar — Full-Stack Developer specializing in Java Spring Boot, React, and MySQL. Currently an SDE Intern at Sologix Energy. View my projects and get in touch." />
-    <meta name="keywords" content="Abhishek Kumar, Full Stack Developer, Software Engineer, Java, Spring Boot, React, Portfolio" />
+    <title>Abhishek Kumar — Full-Stack Developer | Java, Spring Boot &amp; React</title>
+    <meta
+      name="description"
+      content="Portfolio of Abhishek Kumar, a Full-Stack Developer based in Ranchi, Jharkhand, India. Building fast, scalable web applications with Java, Spring Boot, React, and MySQL."
+    />
     <meta name="author" content="Abhishek Kumar" />
-    
+    <meta name="theme-color" content="#070B17" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://abhishek-dev27-portfolio.netlify.app/" />
+
     <!-- Open Graph -->
-    <meta property="og:title" content="Abhishek Kumar | Full-Stack Developer" />
-    <meta property="og:description" content="Full-Stack Developer specializing in Java Spring Boot, React, and MySQL. Currently an SDE Intern at Sologix Energy." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://portfolio-kabhishek54866-25.vercel.app" />
-    
+    <meta property="og:url" content="https://abhishek-dev27-portfolio.netlify.app/" />
+    <meta property="og:title" content="Abhishek Kumar — Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-Stack Developer building scalable web apps with Java, Spring Boot, React, and MySQL."
+    />
+    <!-- TODO(abhishek): replace /og-image.png with your custom 1200x630 social preview card -->
+    <meta property="og:image" content="https://abhishek-dev27-portfolio.netlify.app/og-image.png" />
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Abhishek Kumar | Full-Stack Developer" />
-    <meta name="twitter:description" content="Full-Stack Developer specializing in Java Spring Boot, React, and MySQL." />
-    
-    <!-- Theme Color -->
-    <meta name="theme-color" content="#030014" />
+    <meta name="twitter:title" content="Abhishek Kumar — Full-Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Full-Stack Developer building scalable web apps with Java, Spring Boot, React, and MySQL."
+    />
+    <meta name="twitter:image" content="https://abhishek-dev27-portfolio.netlify.app/og-image.png" />
+
+    <!-- Fonts (only weights actually used, display=swap) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Person Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abhishek Kumar",
+        "jobTitle": "Full-Stack Developer",
+        "url": "https://abhishek-dev27-portfolio.netlify.app/",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Amity University Jharkhand"
+        },
+        "sameAs": [
+          "https://github.com/abhishek-dev27",
+          "https://www.linkedin.com/in/abhishek-kumar-8746a1321/"
+        ]
+      }
+    </script>
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersLight =
+            window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : prefersLight ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
   </head>
-  <body>
+  <body class="antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

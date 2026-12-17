@@ -1,145 +1,45 @@
-<![CDATA[<div align="center">
+# Abhishek Kumar — Full-Stack Developer Portfolio
 
-# ✦ Abhishek Kumar — Developer Portfolio
-
-A modern, animated developer portfolio built with **React**, **Vite**, and **Framer Motion**.  
-Showcasing projects, skills, experience, and contact — all in a sleek dark-themed interface.
-
-[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-kabhishek54866-25.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-abhishek--dev27-181717?style=for-the-badge&logo=github)](https://github.com/abhishek-dev27)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek_Kumar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhishek-kumar-8746a1321/)
-
-</div>
+A multi-page, color-blocked developer portfolio built with **React 19**, **Vite**, **Tailwind CSS v4**, **Framer Motion**, **Lenis**, **React Router**, and **React Hook Form + Zod**.
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
-| Layer        | Technology                            |
-| ------------ | ------------------------------------- |
-| **Frontend** | React 19, JSX                         |
-| **Build**    | Vite 8                                |
-| **Styling**  | Vanilla CSS (glassmorphism, gradients)|
-| **Animation**| Framer Motion                         |
-| **Icons**    | React Icons (Feather)                 |
-| **Hosting**  | Vercel                                |
-
----
-
-## ✨ Features
-
-- **🎨 Premium Dark UI** — Glassmorphism, smooth gradients, and custom color palette
-- **⚡ Buttery Animations** — Scroll-triggered reveals, hover effects, and page transitions via Framer Motion
-- **📱 Fully Responsive** — Optimized layout for mobile, tablet, and desktop
-- **🧭 Sticky Navbar** — Scroll-aware with blur backdrop and mobile hamburger menu
-- **🧩 Bento Grid Projects** — Dynamic project cards with GitHub links, tags, and bullet descriptions
-- **🛠 Skills Section** — Categorized tech stack with animated skill badges
-- **💼 Experience Timeline** — Professional journey with role details
-- **📬 Contact Section** — Direct email CTA and social links
-- **🌌 Particle Background** — Custom animated canvas background
+| Layer | Technology |
+|---|---|
+| **Frontend** | React 19, Vite 8, React Router |
+| **Styling** | Tailwind CSS v4 + CSS Section Tone Variables |
+| **Animation** | Framer Motion, Lenis Smooth Scroll |
+| **Forms** | React Hook Form + Zod + Formspree |
+| **Icons** | Lucide React, React Icons |
+| **Hosting** | Netlify |
 
 ---
 
-## 📂 Project Structure
-
-```
-portfolio/
-├── public/
-│   ├── favicon.svg
-│   └── icons.svg
-├── src/
-│   ├── assets/
-│   │   └── hero.png
-│   ├── components/
-│   │   ├── Background.jsx      # Animated particle canvas
-│   │   ├── Contact.jsx         # Contact CTA section
-│   │   ├── Experience.jsx      # Work experience timeline
-│   │   ├── Footer.jsx          # Footer with social links
-│   │   ├── Hero.jsx            # Landing hero section
-│   │   ├── Navbar.jsx          # Responsive navigation bar
-│   │   ├── Projects.jsx        # Bento-grid project showcase
-│   │   └── Skills.jsx          # Tech stack / skills grid
-│   ├── App.jsx                 # Root component
-│   ├── App.css                 # Component-level styles
-│   ├── index.css               # Global styles & design tokens
-│   └── main.jsx                # React entry point
-├── index.html
-├── package.json
-├── vite.config.js
-├── vercel.json
-└── README.md
-```
-
----
-
-## 🛠 Getting Started
-
-### Prerequisites
-
-- **Node.js** ≥ 18
-- **npm** ≥ 9
-
-### Installation
+## Local Development
 
 ```bash
-# Clone the repository
-git clone https://github.com/abhishek-dev27/portfolio.git
-cd portfolio
-
-# Install dependencies
 npm install
-
-# Start development server
 npm run dev
 ```
 
-The app will be running at **http://localhost:5173**
-
-### Build for Production
-
-```bash
-npm run build
-npm run preview   # Preview the production build locally
-```
+Open **http://localhost:5173** in your browser.
 
 ---
 
-## 🌐 Deployment
+## Deploying to Netlify
 
-This project is deployed on **Vercel** with automatic builds on every push to `main`.
-
-```bash
-# Deploy manually via Vercel CLI
-npx vercel --prod
-```
-
----
-
-## 📸 Featured Projects
-
-| Project | Tech | Description |
-|---------|------|-------------|
-| **General Store Management** | Spring Boot, React, MySQL | Full-stack e-commerce with POS, Live Chat, 12+ features |
-| **ShopVerse E-Commerce** | React, Express, MongoDB | Complete shopping platform with JWT auth & admin dashboard |
-| **TaskFlow Management** | React, Vite | Kanban board, Pomodoro timer, Analytics & Calendar views |
-| **ExamGuard AI** | Node.js, TensorFlow.js | AI-powered proctoring for secure online examinations |
-| **Blog Platform** | Express, React, SQLite | Full-stack blog with JWT auth, CRUD posts & comments |
-| **Nexus Board** | Gemini API, Vanilla JS | Agent-first workspace with autonomous AI agents |
-| **NexTrack Railways** | Vanilla JS, DOM | Live train tracking dashboard with glassmorphism UI |
-| **Attendance Nexus** | Web App | Smart attendance calculator with responsive design |
-| **Oxford Public School** | HTML5 Canvas, SEO | Premium landing page with particle systems & animations |
-
----
-
-## 📄 License
-
-This project is open source and available for personal use.
-
----
-
-<div align="center">
-
-**Built with ❤️ by [Abhishek Kumar](https://github.com/abhishek-dev27)**
-
-</div>
-]]>
+1. **Connect Repository**: Log in to [Netlify](https://app.netlify.com/), click **Add new site → Import an existing project**, and select your GitHub repository.
+2. **Build Settings** *(auto-detected from `netlify.toml`)*:
+   - **Build command**: `npm run build`
+   - **Publish directory**: `dist`
+   - **Node version**: `20`
+3. **Environment Variables** *(Site configuration → Environment variables)*:
+   - `GMAIL_USER`: Gmail address used by `netlify/functions/contact.mjs`
+   - `GMAIL_APP_PASSWORD`: 16-character Google App Password (marked secret, scoped to Functions)
+   - `CONTACT_TO_EMAIL`: Optional recipient email override (defaults to `GMAIL_USER`)
+   - `VITE_FORM_ENDPOINT`: Optional external form endpoint override (leave blank to use `/.netlify/functions/contact`)
+   - `VITE_ADMIN_PIN`: Optional custom passcode for `/admin`
+4. **Live Site**: https://abhishek-dev27-portfolio.netlify.app (or set a custom domain under **Domain management → Add a domain**).
+5. **Custom Domain**: Go to **Domain management → Add a domain** and follow the DNS instructions to point your custom domain with automatic HTTPS.
